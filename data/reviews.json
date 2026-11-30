@@ -1,0 +1,44 @@
+{
+  "_nota": "Snapshot manual de las reseñas de Google. Se reemplazará automáticamente cuando esté la GitHub Action con la API de Places.",
+  "fuente": "google",
+  "actualizado": "2026-11-30",
+  "rating": 5,
+  "total": 25,
+  "reviews": [
+    {
+      "author": "Silvana Isabel Díaz Lagos",
+      "photo": "https://lh3.googleusercontent.com/a-/ALV-UjXMHB-XfMV_gl8XXBpDo9DdSzCPaukr3X7eBAQX9n5z-Sph3ePH=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "text": "Uno no sabe cómo es el servicio hasta que lo contrata! Soy muy desconfiada pero decidí tomar el riesgo debido a los buenos comentarios, y no me equivoqué! La atención de Nicolás fue impecable, su servicio de limpieza maravilloso! Mi auto volvió a la vida ❤️ estoy pensando en realizar la mantencion de mi auto con él, pues quedó claro que le gusta lo que hace, y eso se nota en los resultados! Quedé muy conforme. Pude pagar con link de pago de mercado pago, así que excelente. Gracias!",
+      "time": "Hace una semana"
+    },
+    {
+      "author": "Jaime Segura",
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocIW1qL_miqDD3OEMgXmMeu_wp0CSdSoF4J2bfi5PHGg3JJFpw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "text": "Excelente servicio y totalmente recomendable. Encontré el negocio a través de internet y, sinceramente, al principio tenía algunas dudas, pero la experiencia superó completamente mis expectativas.\nRealicé una limpieza completa de tapicería, pulido exterior y limpieza de llantas, y el resultado fue impecable. El vehículo quedó como nuevo, con un nivel de detalle y terminación muy buenas.\nAdemás, destacaría la seriedad y profesionalismo del equipo: cumplieron exactamente con los plazos comprometidos, tanto en la recepción como en la entrega del vehículo, manteniéndome informado durante todo el proceso.\nSin duda, un trabajo 10 de 10. Se nota la dedicación y el compromiso con la calidad. Volvería a confiar en ellos y los recomendaría sin dudar.",
+      "time": "Hace 2 meses"
+    },
+    {
+      "author": "sebastian arturo aguayo astete",
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocLM8x7Trq6K8idEVdaN8IzL-Y9BC6NaN3i3JvvIEySqmk3w3Q=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "text": "Un excelente trabajo\nLos diasnogticos muy adecuados\nEl trabajo exelente muy detallado\nLos productos de muy buena calidad\nLos Fluidos utilizados exelentes\nL\nEl trato muy amable y empáticos\nSus recomendaciones muy adecuadas y consecuentes con el Trabajo\nTotalmente Recomendado",
+      "time": "Hace una semana"
+    },
+    {
+      "author": "Oscar Miranda",
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocJcgjjI6IcSUjN8W-J1fTvklAXzRU_Ac8lcF0FmWF7KEtIJdw=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "text": "Le realizaron mantención de 10 mil kilometros a mi auto y fue todo muy bien y rápido. Con fotos y videos del procedimiento. Todo muy transparente y confiable. Quedé muy conforme cln la atención y lo realizado. 100 porciento confiable.",
+      "time": "Hace 2 meses"
+    },
+    {
+      "author": "Ankator Astaersgard",
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocL5kXrt4pQd_TreC64P5tBjJgE1B-bH1vialTFpGNSln_4pXQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "text": "Realice una limpieza interior full y un pulido abrillantador junto con el pack de lavado de chasis + limpieza de motor, y nada que decir un trabajo 100% profesional. Era un auto usado y lo devolvieron a sus días de gloria, se nota y se agradece el compromiso con lo que hacen. Son con diferencia los mejores. Agradecimientos especiales a Nicolás, un grande.",
+      "time": "Hace 3 meses"
+    }
+  ]
+}

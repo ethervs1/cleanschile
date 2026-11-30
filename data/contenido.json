@@ -1,0 +1,191 @@
+{
+  "_ayuda": "Edita este archivo para cambiar textos, precios, fotos y datos de contacto. Las rutas de imágenes son relativas a la raíz del sitio. Ver README.md.",
+
+  "contacto": {
+    "telefono": "+569 520 95 222",
+    "whatsapp": "56952095222",
+    "email": "contacto@cleanschile.cl",
+    "direccion": "Uruguay #530, La Cisterna, RM",
+    "direccionCorta": "Uruguay #530, La Cisterna · Santiago",
+    "mapaEmbed": "https://maps.google.com/maps?q=Uruguay+530,+La+Cisterna,+Santiago,+Chile&t=&z=16&ie=UTF8&iwloc=&output=embed",
+    "mensajeWhatsapp": "Hola Cleanschile, visité tu web y me gustaría cotizar un servicio!"
+  },
+
+  "horario": [
+    { "dias": "Lunes – Viernes", "horas": "9:00 – 19:00" },
+    { "dias": "Sábado", "horas": "10:00 – 15:00" },
+    { "dias": "Domingo", "horas": "Solo con agendamiento previo", "destacado": true }
+  ],
+
+  "redes": {
+    "instagram": { "url": "https://instagram.com/cleanschile.detailingcar", "texto": "@cleanschile.detailingcar" },
+    "facebook": { "url": "https://www.facebook.com/share/1B8W4cT7Ci/?mibextid=wwXIfr", "texto": "Cleanschile · Facebook" },
+    "tiktok": { "url": "https://www.tiktok.com/@cleanschile", "texto": "@cleanschile · TikTok" }
+  },
+
+  "hero": {
+    "bajada": "Nanotecnología y precisión. Tu vehículo transformado al nivel que merece.",
+    "stats": [
+      { "num": "400+", "label": "Autos detallados" },
+      { "num": "5★", "label": "Valoración promedio" },
+      { "num": "1 Día", "label": "Entrega express" }
+    ]
+  },
+
+  "servicios": [
+    {
+      "id": "detallado-exterior", "tag": "Exterior", "color": "#3B82F6", "icono": "sparkles",
+      "foto": "assets/img/servicios/detallado-exterior/foto.jpg",
+      "titulo": "Detallado Exterior",
+      "descripcion": "Protegemos y devolvemos el brillo original a la carrocería. Descontaminamos la pintura, eliminamos micro-rayas y aplicamos selladores de alta calidad para un acabado espejo duradero.",
+      "precio": "Desde $80.000"
+    },
+    {
+      "id": "sellado-ceramico", "tag": "Premium ✦", "color": "#8B5CF6", "icono": "shield",
+      "foto": "assets/img/servicios/sellado-ceramico/foto.jpg",
+      "titulo": "Sellado Cerámico",
+      "descripcion": "Máxima protección de nivel nanotecnológico contra agentes químicos, rayos UV y marcas de agua. Aporta un brillo profundo insuperable y propiedades hidrofóbicas extremas.",
+      "precio": "Desde $160.000",
+      "pagina": "sellado-ceramico"
+    },
+    {
+      "id": "detallado-interior", "tag": "Interior", "color": "#EC4899", "icono": "sofa",
+      "foto": "assets/img/servicios/detallado-interior/foto.jpg",
+      "titulo": "Detallado Interior",
+      "descripcion": "Una renovación profunda y detallada del habitáculo. Desinfectamos, eliminamos manchas difíciles y acondicionamos plásticos, cuero y textiles con productos de grado profesional.",
+      "precio": "Desde $70.000"
+    },
+    {
+      "id": "llantas", "tag": "Llantas", "color": "#EAB308", "icono": "lightbulb",
+      "foto": "assets/img/servicios/pulido-focos/foto.jpg",
+      "titulo": "Limpieza y Pulido de Llantas",
+      "descripcion": "Recupera el brillo y la estética de tus llantas con una limpieza profunda y pulido de alta precisión. Eliminamos suciedad incrustada, óxido y manchas para un resultado impecable.",
+      "precio": "Desde $35.000"
+    },
+    {
+      "id": "pre-venta", "tag": "Valor", "color": "#84CC16", "icono": "trending",
+      "foto": "assets/img/servicios/pre-venta/foto.jpg",
+      "titulo": "Tratamiento Pre-Venta",
+      "descripcion": "Preparamos tu vehículo de manera estratégica para destacar en el mercado. Un refresco estético completo diseñado para maximizar su valor comercial y acelerar la venta.",
+      "precio": "Desde $120.000"
+    },
+    {
+      "id": "mantencion", "tag": "Mantención", "color": "#06B6D4", "icono": "wrench",
+      "foto": "assets/img/servicios/mantencion/foto.jpg",
+      "titulo": "Mantención Automotriz",
+      "descripcion": "Cuidado preventivo y técnico para asegurar el rendimiento óptimo de tu motor. Servicios de mantenimiento express realizados con lubricantes y filtros de grado premium.",
+      "precio": "Desde $120.000"
+    },
+    {
+      "id": "pack-invierno", "tag": "Invierno", "color": "#38BDF8", "icono": "droplets",
+      "foto": "",
+      "titulo": "Pack Protección Invierno",
+      "descripcion": "Escudo hidrofóbico en pintura y vidrios que repele el agua de lluvia. Protege tu vehículo de la humedad y el frío con una barrera de nanotecnología de alto rendimiento.",
+      "precio": "Desde $60.000"
+    },
+    {
+      "id": "lavado-boutique", "tag": "Lavado", "color": "#F472B6", "icono": "star",
+      "foto": "",
+      "titulo": "Lavado Boutique",
+      "descripcion": "Limpieza de alta precisión y cuidado minucioso para un acabado impecable. Cada rincón de tu vehículo tratado con los mejores productos y técnicas de detailing profesional.",
+      "precio": "Desde $25.000"
+    },
+    {
+      "id": "motos", "tag": "Motos", "color": "#F97316", "icono": "bike",
+      "foto": "",
+      "titulo": "Detallado Motocicletas",
+      "descripcion": "Tratamiento estético de alta precisión y cuidado minucioso para un acabado impecable en dos ruedas. Restauramos y protegemos cada detalle de tu moto con productos de grado profesional.",
+      "precio": "Desde $70.000"
+    }
+  ],
+
+  "formularioServicios": [
+    "Detallado Exterior", "Sellado Cerámico", "Detallado Interior", "Pulido de Focos",
+    "Tratamiento Pre-Venta", "Mantención Automotriz", "Otro / Consulta General"
+  ],
+
+  "antesDespues": [
+    { "antes": "assets/img/trabajos/IMG_5104.jpg", "despues": "assets/img/trabajos/IMG_5114.jpg", "titulo": "Corrección de Pintura", "servicio": "Detallado Exterior" },
+    { "antes": "assets/img/trabajos/D68BCFA9-3A41-43B7-A0FC-B26EA40E958A.jpg", "despues": "assets/img/trabajos/0F863A68-4AF8-4DEF-8D11-25D31188C82B.jpg", "titulo": "Limpieza de Tapizado", "servicio": "Detallado Interior" },
+    { "antes": "assets/img/trabajos/5C13D4A1-5D9B-4AC7-8872-5B971785337D.jpg", "despues": "assets/img/trabajos/D5753914-8839-411F-B54D-C0B89F34781F.jpg", "titulo": "Limpieza de Motor", "servicio": "Mantención Automotriz" },
+    { "antes": "assets/img/trabajos/5D667D31-1105-4F99-B5F8-3EBE38AD267C.jpg", "despues": "assets/img/trabajos/0203023A-DDED-4AD7-910E-E26910A13C6E.jpg", "titulo": "Pulido de Rines", "servicio": "Detallado Exterior" },
+    { "antes": "assets/img/trabajos/E9F818F8-F820-4A5B-A0A3-86B7BC2C990B.jpg", "despues": "assets/img/trabajos/A27CB263-7521-40FC-A74B-125954107EA7.jpg", "titulo": "Pulido de Focos", "servicio": "Pulido de Focos" }
+  ],
+
+  "galeria": [
+    "assets/img/trabajos/resultados/IMG_1152.jpg",
+    "assets/img/trabajos/resultados/IMG_1329.jpg",
+    "assets/img/trabajos/resultados/IMG_1671.jpg",
+    "assets/img/trabajos/resultados/IMG_1960.jpg",
+    "assets/img/trabajos/resultados/IMG_3239.jpg",
+    "assets/img/trabajos/resultados/IMG_3664.jpg",
+    "assets/img/trabajos/resultados/IMG_3724.jpg",
+    "assets/img/trabajos/resultados/IMG_3999.jpg",
+    "assets/img/trabajos/resultados/IMG_4306.jpg",
+    "assets/img/trabajos/resultados/IMG_4347.jpg",
+    "assets/img/trabajos/resultados/IMG_4371.jpg",
+    "assets/img/trabajos/resultados/IMG_4375.jpg",
+    "assets/img/trabajos/resultados/IMG_4486.jpg"
+  ],
+
+  "resenaRespaldo": [
+    { "author": "MARIA", "rating": 5, "text": "RESPONSABLE EFICCIENTE", "time": "CFMOTO" }
+  ],
+
+  "sellado": {
+    "mensajeWhatsapp": "Hola Cleanschile, me interesa cotizar el Sellado Cerámico para mi vehículo",
+    "stats": [
+      { "num": "1–3 años", "label": "Duración del sellado" },
+      { "num": "80%", "label": "Más fácil de lavar" },
+      { "num": "9H+", "label": "Dureza de la capa" }
+    ],
+    "packs": [
+      {
+        "nombre": "MEDIUM POLISH", "boton": "Cotizar Medium Polish", "whatsappServicio": "Servicio Medium Polish",
+        "bajada": "Protección cerámica en spray — hasta 18 meses", "color": "#38BDF8", "recomendado": false,
+        "incluye": [
+          "Descontaminado químico de llantas", "Lavado Snow Foam", "Descontaminado de pintura y vidrios",
+          "Detail con un paso de pulido (reduce micro rayas)", "Aplicación sellador cerámico en spray de hasta 18 meses",
+          "Pulido de ópticos y faroles", "Acondicionamiento de neumáticos, plásticos y molduras",
+          "Cortesía: limpieza, aspirado y acondicionamiento interior"
+        ],
+        "precios": [
+          { "tipo": "City Car / Sedan / Hatchback", "precio": "$110.000" },
+          { "tipo": "SUV · Camionetas", "precio": "$140.000" },
+          { "tipo": "SUV y Camionetas XL", "precio": "$180.000" }
+        ]
+      },
+      {
+        "nombre": "CERÁMICO TOP GOLD", "boton": "Cotizar Cerámico Top Gold", "whatsappServicio": "Servicio Top Gold",
+        "bajada": "Sellado cerámico profesional con curado UV", "color": "#EAB308", "recomendado": true,
+        "incluye": [
+          "Descontaminado químico de llantas", "Lavado Snow Foam", "Descontaminado de pintura y vidrios",
+          "Corrección de pintura en dos pasos (pulido + abrillantado)", "Instalación sellado cerámico profesional",
+          "Curado con lámpara UV", "Pulido de ópticos y faroles", "Acondicionamiento de neumáticos, plásticos y molduras",
+          "Cortesía: limpieza, aspirado y acondicionamiento interior"
+        ],
+        "precios": [
+          { "tipo": "City Car / Sedan / Hatchback", "precio": "$249.000" },
+          { "tipo": "SUV · Camionetas", "precio": "$279.000" },
+          { "tipo": "SUV y Camionetas XL", "precio": "$299.000" }
+        ]
+      }
+    ],
+    "antesDespues": { "antes": "assets/img/trabajos/IMG_5104.jpg", "despues": "assets/img/trabajos/IMG_5114.jpg", "titulo": "Corrección de Pintura + Sellado" },
+    "galeria": [
+      "assets/img/trabajos/resultados/IMG_1152.jpg",
+      "assets/img/trabajos/resultados/IMG_1329.jpg",
+      "assets/img/trabajos/resultados/IMG_1671.jpg",
+      "assets/img/trabajos/resultados/IMG_1960.jpg",
+      "assets/img/trabajos/resultados/IMG_3239.jpg",
+      "assets/img/trabajos/resultados/IMG_3664.jpg",
+      "assets/img/trabajos/resultados/IMG_3724.jpg",
+      "assets/img/trabajos/resultados/IMG_3999.jpg"
+    ],
+    "faq": [
+      { "pregunta": "¿El sellado cerámico evita los rayones profundos o piedras en carretera?", "respuesta": "No, el sellado cerámico protege contra microrayas de lavado y agentes químicos. Para impactos de piedras o arañazos profundos, se requiere PPF (Paint Protection Film)." },
+      { "pregunta": "¿Cómo se debe lavar el auto después del sellado?", "respuesta": "Se recomiendan lavados con champú de pH neutro más finalizador de lavado (Quick Detail). Evita los rodillos mecánicos de lavados automáticos, ya que pueden generar microrayas en la capa cerámica." },
+      { "pregunta": "¿Cuánto tiempo demora el proceso de aplicación?", "respuesta": "Por la preparación exhaustiva que requiere el proceso, suele tomar entre 1 y 3 días de trabajo en taller. La corrección de pintura previa es lo que más tiempo demanda y es la clave del resultado final." }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página no encontrada — Cleanschile</title>
+  <meta name="robots" content="noindex">
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem;
+           background: radial-gradient(ellipse 120% 80% at 50% -10%, #0D0D3A 0%, #04040F 50%, #020208 100%); color: #fff; font-family: system-ui, sans-serif; }
+    h1 { font-size: clamp(4rem, 15vw, 9rem); margin: 0; line-height: 1; color: #EAB308; letter-spacing: -.02em; }
+    p { color: rgba(203, 213, 225, .6); margin: 1rem 0 2rem; }
+    a { display: inline-block; padding: .9rem 2rem; border-radius: 999px; background: linear-gradient(135deg, #EAB308, #FDE047); color: #000; font-weight: 700; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>404</h1>
+    <p>La página que buscas no existe o cambió de lugar.</p>
+    <a id="home" href="/">Volver al inicio</a>
+  </div>
+  <script>
+    // En GitHub Pages de proyecto (usuario.github.io/repo/) el inicio está en /repo/
+    if (location.hostname.endsWith('github.io')) {
+      const seg = location.pathname.split('/')[1];
+      if (seg) fetch('/' + seg + '/data/contenido.json', { method: 'HEAD' })
+        .then((r) => { if (r.ok) document.getElementById('home').href = '/' + seg + '/'; });
+    }
+  </script>
+</body>
+</html>
